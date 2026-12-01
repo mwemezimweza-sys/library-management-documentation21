@@ -16,3 +16,6 @@ This project contains software engineering assignment documentation.
 
 \- Git Version Control
 
+Book Management Feature
+This feature supports adding, updating, searching and managing library books.
+Contributor: nasfed
