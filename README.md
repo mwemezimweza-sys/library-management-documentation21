@@ -16,3 +16,4 @@ This project contains software engineering assignment documentation.
 
 \- Git Version Control
 
+Project Status: Member management update
